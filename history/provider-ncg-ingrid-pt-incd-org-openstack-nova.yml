@@ -1,7 +1,7 @@
 url: https://stratus.a.acnca.pt:5000/v3
-status: up
-code: 200
-responseTime: 460
-lastUpdated: 2026-12-24T02:58:42.128Z
+status: down
+code: 503
+responseTime: 388
+lastUpdated: 2026-12-24T15:11:47.125Z
 startTime: 2023-05-23T14:39:04.000Z
 generator: Upptime <https://github.com/upptime/upptime>
